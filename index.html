@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Математический анализ - Главная страница</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation - Mobile First -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light border-bottom">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Математический анализ</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Главная</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="limits.html">Пределы</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="derivatives.html">Производные</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#fragment">О курсе</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="bg-light border-bottom py-4">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-12 col-md-auto text-center text-md-start mb-3 mb-md-0">
+                    <img src="IMG_4231.JPG" alt="Логотип сайта" class="logo rounded border" width="80" height="80">
+                </div>
+                <div class="col-12 col-md text-center text-md-start">
+                    <h1 class="display-4 mb-0">Математический анализ</h1>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container my-5">
+        <!-- Mobile First: На мобильных устройствах таблица показывается ПЕРВОЙ -->
+        
+        <!-- Table Section - Order 1 on mobile, 2 on desktop -->
+        <section class="mb-5 order-1 order-lg-2">
+            <div class="card">
+                <div class="card-header">
+                    <h2 class="h4 mb-0">Таблица разделов курса математического анализа</h2>
+                </div>
+                <div class="card-body p-0">
+                    <div class="table-responsive">
+                        <table class="table table-striped table-hover mb-0">
+                            <thead class="table-dark">
+                                <tr>
+                                    <th scope="col">Раздел</th>
+                                    <th scope="col">Тема</th>
+                                    <th scope="col">Сложность</th>
+                                    <th scope="col">Часы</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td rowspan="2" class="align-middle">Пределы</td>
+                                    <td>Предел функции</td>
+                                    <td><span class="badge bg-warning">Средняя</span></td>
+                                    <td>8</td>
+                                </tr>
+                                <tr>
+                                    <td>Непрерывность функций</td>
+                                    <td><span class="badge bg-warning">Средняя</span></td>
+                                    <td>6</td>
+                                </tr>
+                                <tr>
+                                    <td colspan="2" class="fw-bold">Дифференциальное исчисление</td>
+                                    <td><span class="badge bg-danger">Высокая</span></td>
+                                    <td>12</td>
+                                </tr>
+                                <tr>
+                                    <td>Интегралы</td>
+                                    <td>Неопределенный интеграл</td>
+                                    <td><span class="badge bg-danger">Высокая</span></td>
+                                    <td>10</td>
+                                </tr>
+                                <tr>
+                                    <td rowspan="2" class="align-middle">Ряды</td>
+                                    <td>Числовые ряды</td>
+                                    <td><span class="badge bg-danger">Высокая</span></td>
+                                    <td>8</td>
+                                </tr>
+                                <tr>
+                                    <td>Степенные ряды</td>
+                                    <td><span class="badge bg-dark">Очень высокая</span></td>
+                                    <td>10</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Links Section - Order 2 on mobile, 1 on desktop -->
+        <section class="mb-5 order-2 order-lg-1">
+            <div class="card">
+                <div class="card-header">
+                    <h2 class="h4 mb-0">Список гиперссылок</h2>
+                </div>
+                <div class="card-body">
+                    <div class="row">
+                        <div class="col-12">
+                            <ol class="list-group list-group-numbered">
+                                <li class="list-group-item d-flex justify-content-between align-items-start">
+                                    <div>
+                                        <a href="http://kubsu.ru" class="link-primary">Абсолютная гиперссылка на kubsu.ru</a>
+                                    </div>
+                                </li>
+                                <li class="list-group-item">
+                                    <a href="https://kubsu.ru" class="link-primary">Абсолютная на kubsu.ru по https</a>
+                                </li>
+                                <li class="list-group-item">
+                                    <a href="https://kubsu.ru" class="link-primary">
+                                        <img src="image.jpg" alt="Цветок" class="img-thumbnail" width="100">
+                                    </a>
+                                </li>
+                                <li class="list-group-item">
+                                    <a href="limits.html" class="link-primary">Сокращенная ссылка на внутреннюю страницу</a>
+                                </li>
+                                <li class="list-group-item">
+                                    <a href="index.html" class="link-primary">Сокращенная ссылка на главную страницу</a>
+                                </li>
+                                <li class="list-group-item">
+                                    <a href="#fragment" class="link-primary">Ссылка на фрагмент текущей страницы</a>
+                                </li>
+                                <li class="list-group-item">
+                                    <a href="function_analyzer.html?a=2&b=3&c=1" class="link-primary">Ссылка с тремя параметрами в URL</a>
+                                </li>
+                                <li class="list-group-item">
+                                    <a href="theorem.html?id=lagrange" class="link-primary">Ссылка с параметром id в URL</a>
+                                </li>
+                                <li class="list-group-item">
+                                    <a href="derivatives.html" class="link-primary">Относительная ссылка в текущем каталоге</a>
+                                </li>
+                                <li class="list-group-item">
+                                    <a href="about/author.html" class="link-primary">Относительная в каталоге about</a>
+                                </li>
+                                <li class="list-group-item">
+                                    <a href="overview.html" class="link-primary">Относительная уровнем выше текущего</a>
+                                </li>
+                                <li class="list-group-item">
+                                    <a href="course_info.html" class="link-primary">Относительная двумя уровнями выше</a>
+                                </li>
+                                <li class="list-group-item">
+                                    Изучая математический анализ, особенно важны <a href="limits.html" class="link-primary">пределы функций</a> как основа всего курса
+                                </li>
+                                <li class="list-group-item">
+                                    <a href="https://yandex.ru#fragment" class="link-primary">Ссылка на фрагмент страницы стороннего сайта</a>
+                                </li>
+                                <li class="list-group-item">
+                                    <div class="mb-2">Ссылки из областей картинки:</div>
+                                    <img src="im2.png" alt="Фигуры" usemap="#map1" class="img-fluid border" width="200">
+                                    <map name="map1">
+                                        <area shape="rect" coords="20,20,90,90" href="theorem.html?id=lagrange" alt="теорема">
+                                        <area shape="circle" coords="150,80,40" href="about/author.html" alt="об авторе">
+                                        <area shape="poly" coords="90,85,180,165,30,180" href="derivatives.html" alt="производные функции">
+                                    </map>
+                                </li>
+                                <li class="list-group-item">
+                                    <a href="" class="link-secondary">Ссылка с пустым href</a>
+                                </li>
+                                <li class="list-group-item">
+                                    <a class="link-secondary">Ссылка без href</a>
+                                </li>
+                                <li class="list-group-item">
+                                    <a href="https://example.com" rel="nofollow" class="link-primary">Ссылка запрещенная для поисковиков</a>
+                                </li>
+                                <li class="list-group-item">
+                                    <a href="https://example.com" rel="noindex" class="link-primary">Запрещенная для индексации</a>
+                                </li>
+                                <li class="list-group-item">
+                                    <div class="mb-2">Нумерованный список ссылок с подписями:</div>
+                                    <ol class="list-group list-group-numbered">
+                                        <li class="list-group-item p-2">
+                                            <a href="limits.html" title="Теория пределов" class="link-primary">Пределы</a>
+                                        </li>
+                                        <li class="list-group-item p-2">
+                                            <a href="derivatives.html" title="Производные функций" class="link-primary">Производные</a>
+                                        </li>
+                                        <li class="list-group-item p-2">
+                                            <a href="theorem.html" title="Основные теоремы" class="link-primary">Теоремы</a>
+                                        </li>
+                                    </ol>
+                                </li>
+                                <li class="list-group-item">
+                                    <a href="ftp://user:password@ftp.example.com/file.txt" class="link-primary">FTP ссылка с авторизацией</a>
+                                </li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+        <!-- Fragment Section - Order 3 -->
+        <section class="mb-5 order-3" id="fragment">
+            <div class="alert alert-warning" role="alert">
+                <h2 class="h4 alert-heading">Фрагмент страницы - О курсе</h2>
+                <p class="mb-2">Добро пожаловать на сайт по математическому анализу!</p>
+                <p class="mb-0">Здесь вы найдете основные темы курса математического анализа.</p>
+            </div>
+        </section>
+
+        <!-- Form Section - Order 4 -->
+        <section class="mb-5 order-4">
+            <div class="card">
+                <div class="card-header">
+                    <h2 class="h4 mb-0">Форма обратной связи</h2>
+                </div>
+                <div class="card-body">
+                    <form action="/" method="POST" class="needs-validation" novalidate>
+                        <div class="row">
+                            <div class="col-12 col-md-6 mb-3">
+                                <label for="fio" class="form-label">ФИО</label>
+                                <input type="text" class="form-control" id="fio" name="fio" pattern="[А-Яа-яЁё\s]+" title="ФИО должно содержать только буквы" required>
+                                <div class="invalid-feedback">
+                                    Пожалуйста, введите ФИО корректно.
+                                </div>
+                            </div>
+                            
+                            <div class="col-12 col-md-6 mb-3">
+                                <label for="phone" class="form-label">Телефон</label>
+                                <input type="tel" class="form-control" id="phone" name="phone" pattern="[0-9]{10}" title="Телефон должен содержать 10 цифр" required>
+                                <div class="invalid-feedback">
+                                    Телефон должен содержать 10 цифр.
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="row">
+                            <div class="col-12 col-md-6 mb-3">
+                                <label for="email" class="form-label">E-mail</label>
+                                <input type="email" class="form-control" id="email" name="email" required>
+                                <div class="invalid-feedback">
+                                    Пожалуйста, введите корректный email.
+                                </div>
+                            </div>
+                            
+                            <div class="col-12 col-md-6 mb-3">
+                                <label for="birthdate" class="form-label">Дата рождения</label>
+                                <input type="date" class="form-control" id="birthdate" name="birthdate">
+                            </div>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label class="form-label">Пол</label>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="gender" value="male" id="male">
+                                <label class="form-check-label" for="male">Мужской</label>
+                            </div>
+                            <div class="form-check">
+                                <input class="form-check-input" type="radio" name="gender" value="female" id="female">
+                                <label class="form-check-label" for="female">Женский</label>
+                            </div>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label for="language" class="form-label">Любимый язык программирования</label>
+                            <select class="form-select" name="language" id="language" multiple size="5">
+                                <option value="pascal">Pascal</option>
+                                <option value="c">C</option>
+                                <option value="cpp">C++</option>
+                                <option value="javascript">JavaScript</option>
+                                <option value="php">PHP</option>
+                                <option value="python">Python</option>
+                                <option value="java">Java</option>
+                                <option value="haskel">Haskel</option>
+                                <option value="clojure">Clojure</option>
+                                <option value="prolog">Prolog</option>
+                                <option value="scala">Scala</option>
+                            </select>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label for="message" class="form-label">Вопрос или комментарий</label>
+                            <textarea class="form-control" id="message" name="message" rows="5"></textarea>
+                        </div>
+                        
+                        <div class="form-check mb-3">
+                            <input class="form-check-input" type="checkbox" name="agreement" id="agreement" required>
+                            <label class="form-check-label" for="agreement">
+                                Согласен с обработкой данных
+                            </label>
+                            <div class="invalid-feedback">
+                                Необходимо согласие с обработкой данных.
+                            </div>
+                        </div>
+                        
+                        <div class="d-grid d-md-block">
+                            <button type="submit" class="btn btn-primary">Отправить</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-light py-4 mt-5">
+        <div class="container">
+            <div class="text-center">
+                <p class="mb-0">&copy; Сергеева Арина, студентка 2 курса Прикладная информатика</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Form validation script -->
+    <script>
+        // Bootstrap form validation
+        (function() {
+            'use strict';
+            window.addEventListener('load', function() {
+                var forms = document.getElementsByClassName('needs-validation');
+                var validation = Array.prototype.filter.call(forms, function(form) {
+                    form.addEventListener('submit', function(event) {
+                        if (form.checkValidity() === false) {
+                            event.preventDefault();
+                            event.stopPropagation();
+                        }
+                        form.classList.add('was-validated');
+                    }, false);
+                });
+            }, false);
+        })();
+    </script>
+</body>
+</html>
